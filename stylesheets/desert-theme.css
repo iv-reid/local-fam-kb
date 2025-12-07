@@ -1,0 +1,301 @@
+/* Desert Reids Knowledge Base - Custom Desert Theme */
+
+/* Import Google Fonts for desert-inspired typography */
+@import url('https://fonts.googleapis.com/css2?family=Crimson+Text:ital,wght@0,400;0,600;1,400&family=Source+Code+Pro:wght@400;600&display=swap');
+
+/* Root variables for desert color palette */
+:root {
+  --desert-sand: #f4e4bc;
+  --desert-sunset: #d2691e;
+  --desert-sage: #9caf88;
+  --desert-sky: #87ceeb;
+  --desert-earth: #8b4513;
+  --desert-cactus: #228b22;
+  --desert-dust: #f5deb3;
+  --desert-stone: #a9a9a9;
+  --desert-gold: #ffd700;
+  --desert-rust: #b7410e;
+}
+
+/* Dark mode desert colors */
+[data-md-color-scheme="slate"] {
+  --desert-sand: #2d2a1f;
+  --desert-sunset: #ff8c42;
+  --desert-sage: #7a9c6b;
+  --desert-sky: #5dade2;
+  --desert-earth: #8b4513;
+  --desert-cactus: #32cd32;
+  --desert-dust: #3a3528;
+  --desert-stone: #696969;
+  --desert-gold: #ffd700;
+  --desert-rust: #ff6b35;
+}
+
+/* Header styling with desert theme */
+.md-header {
+  background: linear-gradient(135deg, var(--desert-sunset) 0%, var(--desert-earth) 100%);
+  box-shadow: 0 2px 8px rgba(210, 105, 30, 0.3);
+}
+
+.md-header__title {
+  font-family: 'Crimson Text', serif;
+  font-weight: 600;
+  color: var(--desert-sand) !important;
+}
+
+/* Navigation tabs with desert styling */
+.md-tabs {
+  background: linear-gradient(90deg, var(--desert-dust) 0%, var(--desert-sand) 100%);
+  border-bottom: 2px solid var(--desert-sunset);
+}
+
+.md-tabs__link {
+  color: var(--desert-earth) !important;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.md-tabs__link:hover {
+  color: var(--desert-sunset) !important;
+  background-color: rgba(210, 105, 30, 0.1);
+}
+
+.md-tabs__link--active {
+  color: var(--desert-sunset) !important;
+  background-color: rgba(210, 105, 30, 0.15);
+  border-bottom: 2px solid var(--desert-sunset);
+}
+
+/* Sidebar navigation */
+.md-nav__title {
+  color: var(--desert-earth) !important;
+  font-family: 'Crimson Text', serif;
+  font-weight: 600;
+}
+
+.md-nav__link {
+  color: var(--desert-earth) !important;
+  transition: color 0.3s ease;
+}
+
+.md-nav__link:hover {
+  color: var(--desert-sunset) !important;
+}
+
+.md-nav__link--active {
+  color: var(--desert-sunset) !important;
+  font-weight: 600;
+}
+
+/* Content area styling */
+.md-content {
+  background: var(--desert-sand);
+}
+
+.md-content__inner {
+  background: var(--desert-sand);
+}
+
+/* Typography improvements */
+.md-typeset h1 {
+  color: var(--desert-earth);
+  font-family: 'Crimson Text', serif;
+  font-weight: 600;
+  border-bottom: 3px solid var(--desert-sunset);
+  padding-bottom: 0.5rem;
+}
+
+.md-typeset h2 {
+  color: var(--desert-earth);
+  font-family: 'Crimson Text', serif;
+  font-weight: 600;
+  border-left: 4px solid var(--desert-sunset);
+  padding-left: 1rem;
+}
+
+.md-typeset h3 {
+  color: var(--desert-rust);
+  font-family: 'Crimson Text', serif;
+  font-weight: 600;
+}
+
+.md-typeset h4 {
+  color: var(--desert-sage);
+  font-family: 'Crimson Text', serif;
+  font-weight: 600;
+}
+
+/* Code blocks with desert styling */
+.md-typeset pre {
+  background: var(--desert-dust);
+  border: 1px solid var(--desert-stone);
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.md-typeset code {
+  background: var(--desert-dust);
+  color: var(--desert-earth);
+  border: 1px solid var(--desert-stone);
+  border-radius: 4px;
+  font-family: 'Source Code Pro', monospace;
+}
+
+/* Links with desert theme */
+.md-typeset a {
+  color: var(--desert-sunset);
+  text-decoration: none;
+  border-bottom: 1px dotted var(--desert-sunset);
+  transition: all 0.3s ease;
+}
+
+.md-typeset a:hover {
+  color: var(--desert-rust);
+  border-bottom: 1px solid var(--desert-rust);
+  background-color: rgba(210, 105, 30, 0.1);
+  padding: 0 2px;
+  border-radius: 3px;
+}
+
+/* Blockquotes with desert styling */
+.md-typeset blockquote {
+  border-left: 4px solid var(--desert-sage);
+  background: linear-gradient(90deg, rgba(156, 175, 136, 0.1) 0%, transparent 100%);
+  color: var(--desert-earth);
+  font-style: italic;
+  padding: 1rem 1.5rem;
+  margin: 1.5rem 0;
+  border-radius: 0 8px 8px 0;
+}
+
+/* Tables with desert theme */
+.md-typeset table:not([class]) {
+  border: 2px solid var(--desert-sunset);
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(210, 105, 30, 0.2);
+}
+
+.md-typeset table:not([class]) th {
+  background: linear-gradient(135deg, var(--desert-sunset) 0%, var(--desert-earth) 100%);
+  color: var(--desert-sand);
+  font-weight: 600;
+  text-align: center;
+}
+
+.md-typeset table:not([class]) td {
+  border-bottom: 1px solid var(--desert-stone);
+  background: var(--desert-sand);
+}
+
+.md-typeset table:not([class]) tr:hover td {
+  background: var(--desert-dust);
+}
+
+/* Search styling */
+.md-search__form {
+  background: var(--desert-sand);
+  border: 2px solid var(--desert-sunset);
+  border-radius: 25px;
+  box-shadow: 0 2px 8px rgba(210, 105, 30, 0.2);
+}
+
+.md-search__input {
+  color: var(--desert-earth);
+  font-family: 'Crimson Text', serif;
+}
+
+.md-search__input::placeholder {
+  color: var(--desert-stone);
+}
+
+/* Footer styling */
+.md-footer {
+  background: linear-gradient(135deg, var(--desert-earth) 0%, var(--desert-sunset) 100%);
+  color: var(--desert-sand);
+}
+
+.md-footer-meta {
+  background: var(--desert-earth);
+}
+
+/* Admonitions with desert theme */
+.md-typeset .admonition {
+  border-radius: 8px;
+  border-left: 4px solid var(--desert-sunset);
+  background: linear-gradient(90deg, rgba(210, 105, 30, 0.1) 0%, transparent 100%);
+}
+
+.md-typeset .admonition-title {
+  background: var(--desert-sunset);
+  color: var(--desert-sand);
+  font-weight: 600;
+}
+
+/* Custom desert-themed elements */
+.desert-accent {
+  color: var(--desert-sunset);
+  font-weight: 600;
+}
+
+.desert-highlight {
+  background: linear-gradient(120deg, var(--desert-gold) 0%, var(--desert-sunset) 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  font-weight: 600;
+}
+
+/* Responsive design adjustments */
+@media screen and (max-width: 76.1875em) {
+  .md-nav--primary .md-nav__title {
+    background: var(--desert-sunset);
+    color: var(--desert-sand);
+  }
+  
+  .md-nav--primary .md-nav__title .md-nav__button {
+    color: var(--desert-sand);
+  }
+}
+
+/* Print styles */
+@media print {
+  .md-header,
+  .md-tabs,
+  .md-nav {
+    display: none;
+  }
+  
+  .md-content {
+    background: white;
+  }
+  
+  .md-typeset h1,
+  .md-typeset h2,
+  .md-typeset h3 {
+    color: black;
+  }
+}
+
+/* Animation for smooth transitions */
+* {
+  transition: color 0.3s ease, background-color 0.3s ease, border-color 0.3s ease;
+}
+
+/* Custom scrollbar for desert theme */
+::-webkit-scrollbar {
+  width: 12px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--desert-dust);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--desert-sunset);
+  border-radius: 6px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--desert-rust);
+}

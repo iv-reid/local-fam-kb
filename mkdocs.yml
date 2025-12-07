@@ -1,0 +1,146 @@
+site_name: Desert Reids Knowledge Base
+site_description: A family knowledge base with desert-inspired styling
+site_author: Desert Reids Family
+site_url: https://desert-reids-kb.local
+
+# Repository
+repo_name: iv-ai-llc/fam-kb
+repo_url: https://github.com/iv-ai-llc/fam-kb
+
+# Configuration
+theme:
+  name: material
+  palette:
+    # Desert sunset color scheme
+    - scheme: default
+      primary: deep orange
+      accent: amber
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    - scheme: slate
+      primary: deep orange
+      accent: amber
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+  features:
+    - navigation.tabs
+    - navigation.tabs.sticky
+    - navigation.sections
+    - navigation.expand
+    - navigation.path
+    - navigation.top
+    - search.highlight
+    - search.share
+    - content.code.copy
+    - content.code.annotate
+  font:
+    text: Roboto
+    code: Roboto Mono
+  icon:
+    repo: fontawesome/brands/github
+    edit: material/pencil
+    view: material/eye
+
+# Custom CSS for desert theme
+extra_css:
+  - stylesheets/desert-theme.css
+
+# Plugins
+plugins:
+  - search
+
+# Page tree
+nav:
+  - 'Home': 'index.md'
+  - 'Emergency Information': 'emergency/README.md'
+  - 'General Knowledge': 'general/README.md'
+  - 'Learning Resources':
+    - 'Overview': 'learn/README.md'
+    - "Boom's Money Adventure": 'learn/money-adventure-curriculum.md'
+    - 'AI CLI Tools for Windows': 'learn/ai-cli-tools-lesson-plan.md'
+    - 'Local AI with Ollama': 'learn/ollama-zero-trust-lesson-plan.md'
+    - 'Financial Literacy & Wealth Building':
+      - 'Overview': 'learn/financial/README.md'
+      - 'Budgeting & Money Management': 'learn/financial/budgeting.md'
+      - 'Saving & Emergency Funds': 'learn/financial/saving.md'
+      - 'Credit & Credit Building': 'learn/financial/credit.md'
+      - 'Homeownership & Generational Wealth': 'learn/financial/homeownership.md'
+      - 'Entrepreneurship': 'learn/financial/entrepreneurship.md'
+      - 'Estate Planning, Wills & Trusts': 'learn/financial/estate-planning.md'
+      - 'Investment Basics': 'learn/financial/investing.md'
+    - 'Health & Wellness':
+      - 'Overview': 'learn/health/README.md'
+      - 'Physical Health': 'learn/health/physical-health.md'
+      - 'Mental Health & Wellness': 'learn/health/mental-health.md'
+      - 'Nutrition & Healthy Eating': 'learn/health/nutrition.md'
+      - 'Preventive Healthcare': 'learn/health/preventive-care.md'
+      - 'Family Health History': 'learn/health/family-history.md'
+    - 'Civil Rights & Community Safety':
+      - 'Overview': 'learn/civil-rights/README.md'
+      - 'Know Your Rights with Law Enforcement': 'learn/civil-rights/law-enforcement.md'
+      - 'Understanding Systemic Racism': 'learn/civil-rights/systemic-racism.md'
+      - 'Community Safety Strategies': 'learn/civil-rights/community-safety.md'
+      - 'Legal Resources & Support': 'learn/civil-rights/legal-resources.md'
+      - 'Advocacy & Action': 'learn/civil-rights/advocacy.md'
+  - 'General Knowledge': 'general/README.md'
+  - 'Things to Remember': 'remember/README.md'
+  - 'Info':
+    - 'Overview': 'info/README.md'
+    - 'Trust':
+      - 'Overview': 'info/trust/README.md'
+      - 'FOR-Trust': 'info/trust/FOR-Trust.md'
+      - 'IV Trust': 'info/trust/IVtrust.md'
+      - 'Mars Reid Trust': 'info/trust/MarsReidTrust.md'
+    - 'Household':
+      - 'Family Finances (template)': 'info/household/family-finances-template.md'
+  - 'Fam-artifacts':
+    - 'Spiritual':
+      - 'Overview': 'Spiritual/README.md'
+      - 'Sermons':
+        - 'Index': 'Spiritual/sermon/README.md'
+        - "Cantat Summary 12-20-14": "Spiritual/sermon/Cantat Summary 12-20-14.md"
+        - "Connection and Alignment": "Spiritual/sermon/Connection and Alignment.md"
+        - "Don't Let This Happen To You!": "Spiritual/sermon/Don't Let This Happen To You!.md"
+        - "E.G White and Prayer": "Spiritual/sermon/E.G White and Prayer.md"
+        - "Grateful": "Spiritual/sermon/Grateful.md"
+        - "I want Jesus in my life": "Spiritual/sermon/I want Jesus in my life.md"
+        - "Is It Your Message": "Spiritual/sermon/Is It Your Message.md"
+        - "Is Your Triangle Shrinking": "Spiritual/sermon/Is Your Triangle Shrinking.md"
+        - "It Didn't Have To Be! 2": "Spiritual/sermon/It Didn't Have To Be! 2.doc.md"
+        - "Just Over The Mountains": "Spiritual/sermon/Just Over The Mountains.md"
+        - "Lest We Forget 2": "Spiritual/sermon/Lest We Forget 2.md"
+        - "Lest We Forget": "Spiritual/sermon/Lest We Forget.md"
+        - "Living In Between Part 2": "Spiritual/sermon/Living In Between Part 2.md"
+        - "Living In Between Part 3": "Spiritual/sermon/Living In Between Part 3.md"
+        - "Lovest Thou Me": "Spiritual/sermon/Lovest Thou Me.md"
+        - "Men of Character - Do You Fit the Bill": "Spiritual/sermon/Men of Character - Do You Fit the Bill.md"
+        - "More Than A Dream 2": "Spiritual/sermon/More Than A Dream 2.md"
+        - "On Line Prayer Meeting 1-29-14": "Spiritual/sermon/On Line Prayer Meeting 1-29-14.md"
+        - "On Track": "Spiritual/sermon/On Track.md"
+        - "Overcomer": "Spiritual/sermon/Overcomer.md"
+        - "SERMON - Another Look At D - D in D": "Spiritual/sermon/SERMON - Another Look At D - D in D.md"
+        - "Sermon - Somebody Bigger 2": "Spiritual/sermon/Sermon - Somebody Bigger 2.md"
+        - "Sermon - Somebody Bigger 3": "Spiritual/sermon/Sermon - Somebody Bigger 3.md"
+        - "Sermon - Somebody Bigger": "Spiritual/sermon/Sermon - Somebody Bigger.md"
+        - "SERMON - The One Adjustment Needed": "Spiritual/sermon/SERMON - The One Adjustment Needed.md"
+        - "Song - Are You Ready For Jesus To Come": "Spiritual/sermon/Song - Are You Ready For Jesus To Come.md"
+        - "Song - Drinking from my Saucer": "Spiritual/sermon/Song - Drinking from my Saucer.md"
+        - "Song - Is My Name Written There": "Spiritual/sermon/Song - Is My Name Written There.md"
+        - "Song - It Won't Be long": "Spiritual/sermon/Song - It Won't Be long.md"
+        - "Song - Jesus Has Promised My Shepherd to be": "Spiritual/sermon/Song - Jesus Has Promised My Shepherd to be.md"
+        - "Song - Keep Me In Your Will": "Spiritual/sermon/Song - Keep Me In Your Will.md"
+        - "Song - That's What Jesus Means to Me": "Spiritual/sermon/Song - That's What Jesus Means to Me.md"
+        - "Song - We have come into His house and gathered": "Spiritual/sermon/Song - We have come into His house and gathered.md"
+        - "Song - When I first heard of Jesus": "Spiritual/sermon/Song - When I first heard of Jesus.md"
+        - "Song God of our fathers": "Spiritual/sermon/Song God of our fathers.md"
+        - "Songs - Drinking From My Saucer & Keep Me In Your Will": "Spiritual/sermon/Songs - Drinking From My Saucer & Keep Me In Your Will.md"
+        - "The Grateful Stump b": "Spiritual/sermon/The Grateful Stump b.md"
+        - "The Grateful Stump": "Spiritual/sermon/The Grateful Stump.md"
+        - "The Thankful Stump": "Spiritual/sermon/The Thankful Stump.md"
+        - "Waymark Elders devotion - Connection": "Spiritual/sermon/Waymark Elders devotion -  Connection.md"
+        - "Waymark Prayer Line - The Call for Restoration": "Spiritual/sermon/Waymark Prayer Line - The Call for Restoration.md"
+
+# Development server
+dev_addr: '127.0.0.1:8000'
